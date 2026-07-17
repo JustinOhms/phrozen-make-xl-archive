@@ -1,0 +1,23 @@
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+System Volume Information/
+
+# Decompressed image (regenerate from the .gz with `gunzip -k`)
+*.img
+
+# Large binary archive assets: distributed via GitHub Releases, not git history.
+# See README.md / INTERNET-ARCHIVE.md.
+/Phrozen-Make-XL-original.img.gz
+/boot-files/
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
